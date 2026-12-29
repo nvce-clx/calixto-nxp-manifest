@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote name="calixto" fetch="https://github.com/nvce-clx" />
+
+  <!-- Take out NXP's versions -->
+  <remove-project name="imx-oei" />
+  <remove-project name="imx-sm" />
+  <remove-project name="uboot-imx" />
+  <remove-project name="linux-imx" />
+
+  <!-- Put the Calixto versions in the same folders -->
+  <project path="vendor/nxp-opensource/imx-oei"    name="imx-oei"      remote="calixto" revision="refs/tags/calixto-android-16.0.0_2.0.0-rc1" />
+  <project path="vendor/nxp-opensource/imx-sm"     name="imx-sm"       remote="calixto" revision="refs/tags/calixto-android-16.0.0_2.0.0-rc1" />
+  <project path="vendor/nxp-opensource/uboot-imx"  name="imx8mp-uboot" remote="calixto" revision="refs/tags/calixto-android-16.0.0_2.0.0-rc1" />
+  <project path="vendor/nxp-opensource/kernel_imx" name="imx8mp-linux" remote="calixto" revision="refs/tags/calixto-android-16.0.0_2.0.0-rc1" />
+
+  <!-- Add the Calixto board -->
+  <project path="device/calixto" name="calixto-nxp-android" remote="calixto" revision="refs/tags/calixto-android-16.0.0_2.0.0-rc1" />
+</manifest>
